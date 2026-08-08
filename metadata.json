@@ -1,0 +1,6 @@
+{
+  "name": "Safeer-e-Mohalla",
+  "description": "Civic-tech community app for documenting Pakistani local culture, crafts, and heritage with AI escalation analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
